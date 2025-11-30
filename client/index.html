@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Latency Arena</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="frame">
+    <div id="top-bar">
+      <div id="startBar">START&nbsp;&nbsp;GAME</div>
+    </div>
+
+    <div id="content-row">
+      <div id="left-panel">
+        <div class="section">
+          <h1>Controls</h1>
+          <p class="line"><span class="label">P1:</span> WASD</p>
+          <p class="line"><span class="label">P2:</span> Arrow Keys</p>
+        </div>
+
+        <div class="section">
+          <h1>Objective</h1>
+          <p class="line">Collect coins. First to 100 wins.</p>
+          <p class="line">Latency: 200 ms simulated.</p>
+        </div>
+
+        <div class="section small">
+          <div id="status"></div>
+        </div>
+
+        <div class="section small">
+          <div id="log"></div>
+        </div>
+      </div>
+
+      <div id="right-panel">
+        <div id="score-strip">
+          <span class="p1-score">Player 1: <span id="p1Score">00</span></span>
+          <span class="vs">VS</span>
+          <span class="p2-score">Player 2: <span id="p2Score">00</span></span>
+        </div>
+
+        <canvas id="game" width="640" height="400"></canvas>
+
+      </div>
+    </div>
+  </div>
+
+  <script src="./src/main.js"></script>
+</body>
+</html>
